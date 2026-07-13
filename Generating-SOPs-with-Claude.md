@@ -57,7 +57,7 @@ A small line under the buttons shows the provenance — e.g. *"Generated with cl
 ## What is (and isn't) sent
 
 - **Sent:** the **redaction-baked** screenshots you're generating from, plus their
-  captions/notes — only when you click **Send to Claude**.
+  captions and window/element metadata — only when you click **Send to Claude**.
 - **Not sent:** raw (un-baked) screenshots, anything you redacted, and any step the
   fail-closed gate can't confirm is baked. Nothing else on your machine is transmitted.
 - The request goes **only to Anthropic** (`api.anthropic.com`) and is billed to your key.

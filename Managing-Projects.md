@@ -21,6 +21,15 @@ count · last-modified date**), with an **Open** button and a **⋯** overflow m
 - **Export →** — export this project to any format.
 - **Delete** — removes the project folder and its screenshots (confirmed first).
 
+## Search
+
+The **search box** in the list header filters projects as you type. It matches both the
+project **title** and the **text inside** the project — step captions, instructions, and the
+SOP overview — so you can find a guide by something written in one of its steps, not just its
+name. **Title matches rank first**, then projects that matched only on their content appear
+under a **"Matches in content"** divider. Search is scoped to the current tab (Projects or
+Archive). Clear it with the **✕** button or by pressing **Esc**.
+
 ## Sorting and grouping
 
 - **Sort** by **Name**, **Created**, or **Modified**, with an ascending/descending toggle.

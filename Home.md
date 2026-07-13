@@ -19,10 +19,10 @@ computer is when you ask Claude to write the SOP — and that request goes only 
 ## Using shotAI
 
 - **[[Capturing Steps]]** — capture modes, what gets recorded, the manual-capture hotkey, and tips for tricky surfaces.
-- **[[Editing and Annotating]]** — arrows, boxes, text, callouts, cropping, and **redacting** sensitive info.
+- **[[Editing and Annotating]]** — insert steps (text, image, +Capture, +Screenshot), callouts, arrows, boxes, text, cropping, and **redacting** sensitive info.
 - **[[Generating SOPs with Claude]]** — connect your API key and have Claude write the guide.
 - **[[Exporting and Sharing]]** — HTML, Word, PowerPoint, PDF, Markdown, and shareable packages.
-- **[[Managing Projects]]** — the home screen: sort, group, multi-select, and archive.
+- **[[Managing Projects]]** — the home screen: **search**, sort, group, multi-select, and archive.
 
 ## Reference
 

@@ -7,12 +7,20 @@ including **redaction**.
 ## The report view
 
 Each step shows its screenshot with a **click marker**, a **caption/heading**, and space for
-an **instruction** and a **note**. From here you can:
+an **instruction**. From here you can:
 
-- **Reorder** steps and **edit** their text inline (heading, instruction, note).
+- **Reorder** steps and **edit** their text inline (heading, instruction).
 - **Delete** a step (floating control over the image) and **zoom** a step's image in the report.
-- **Add content between steps** using the hover **+** affordance: a **text** step, a
-  **callout** (note / caution / warning), or an **image**.
+- **Add content between steps** using the hover **+** affordance:
+  - a **text** step or an **image**,
+  - a **callout** (note / caution / warning),
+  - **+ Capture** — record more steps starting at that spot: pick a capture mode
+    (Screen / Window / Area / Auto), click through the steps as usual, and they're spliced
+    into the report in order,
+  - **+ Screenshot** — a one-shot grab inserted with **no click**: the whole screen, a chosen
+    window, or a dragged area (shotAI hides itself for the grab).
+
+  New steps renumber automatically.
 - **Edit the overview** — the SOP's lead-in paragraph. You can write your own or edit the one
   Claude generates (see [[Generating SOPs with Claude]]).
 - **Open a screenshot in the image editor** (below) to annotate, crop, or redact.
@@ -21,7 +29,10 @@ an **instruction** and a **note**. From here you can:
 
 A **callout** is a highlighted box for something that isn't a numbered step — a **note**,
 **caution**, or **warning**. Callouts render un-numbered (they're annotations, not steps) and
-carry through to every export. You can convert a plain text step to/from a callout.
+carry through to every export. To convert an existing text step, use its **⋯** ("More step
+actions") menu: **Make note / caution / warning callout**, **Change to** another type, or
+**Convert to plain text**. Because callouts aren't counted, converting renumbers the remaining
+steps automatically — in the report and every export.
 
 ## The image editor
 
