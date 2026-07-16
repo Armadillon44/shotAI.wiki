@@ -13,12 +13,16 @@ Open the project and click **⬇ Export** in the report bar, then pick a format:
 | **Word** | `.docx` | Editing in Microsoft Word. |
 | **PowerPoint** | `.pptx` | Training decks — one slide per step. |
 | **PDF** | `.pdf` | Print-ready, fixed layout. |
-| **Markdown** | `.md` (+ images folder) | Wikis, repos, docs-as-code. |
-| **HTML (for Word)** | `.html` | Paste into Word or Google Docs and let them format it. |
+| **Markdown** | `.md` in a **self-contained folder** (the `.md` + its `images/`) | Wikis, repos, docs-as-code. |
+| **HTML (for Word)** | `.html` | A simple, Arial-styled page — paste into Word or Google Docs. |
 
-Exports are written to the project's own **`export/`** folder, and shotAI reveals the file in
-File Explorer when it's done. Exporting the same format again creates a new, numbered file
-rather than overwriting the previous one.
+When you export, a **Save dialog** opens, defaulting to the project's own **`export/`** folder
+— save it there or pick any other location (Cancel aborts). shotAI reveals the file when it's
+done. Markdown always saves as a **self-contained folder** (`<name>/` holding the `.md` and its
+`images/`) so your chosen location stays tidy.
+
+Every step renders as a distinct **card** — a numbered (or callout-glyph) badge beside its
+framed content — consistently across all formats.
 
 ### The document footer
 
@@ -35,8 +39,13 @@ that step and **Save** to bake it. See [[Editing and Annotating]].
 ## Bulk export (several projects at once)
 
 On the home screen you can select multiple projects and export them together — see
-[[Managing Projects]]. You pick one format, and each selected project is exported into its own
-`export/` folder.
+[[Managing Projects]]. Click **⤓ Export ▾** and pick a format under one of two destinations:
+
+- **Each project's own folder** — every selected project exports into its own `export/` folder.
+- **One shared folder…** — pick a single folder once, and all the exports land there.
+
+A progress indicator counts **"Exporting N of M…"** as it works; with the shared-folder option
+the folder opens once when the whole run finishes.
 
 ## Shareable packages (round-trip)
 

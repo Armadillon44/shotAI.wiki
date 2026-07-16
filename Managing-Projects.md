@@ -8,6 +8,11 @@ bulk-managing your guides.
 Each project appears as a card showing its **title**, a **status chip**, and metadata (**step
 count · last-modified date**), with an **Open** button and a **⋯** overflow menu.
 
+The list **auto-refreshes** so it stays accurate when projects change outside the app — e.g.
+cloud sync, or edits made on another machine. It re-lists when the window regains focus and
+periodically (~20s) while the home screen is showing; refreshes pause while you're typing in
+search or renaming so the list never shifts under you.
+
 ### Status chips
 
 - **SOP ready** (green) — Claude has written the guide (it has an overview or AI-written steps).

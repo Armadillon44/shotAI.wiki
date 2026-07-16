@@ -6,8 +6,10 @@ including **redaction**.
 
 ## The report view
 
-Each step shows its screenshot with a **click marker**, a **caption/heading**, and space for
-an **instruction**. From here you can:
+Each step is a distinct **card** — a numbered badge (or a callout glyph) beside the step's
+framed content — so steps read as separate units. It shows the screenshot with a **click
+marker**, a **caption/heading**, and space for an **instruction**. This framing carries through
+to every export. From here you can:
 
 - **Reorder** steps and **edit** their text inline (heading, instruction).
 - **Delete** a step (floating control over the image) and **zoom** a step's image in the report.
