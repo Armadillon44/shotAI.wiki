@@ -16,13 +16,14 @@ to every export. From here you can:
 - **Add content between steps** using the hover **+** affordance:
   - a **text** step or an **image**,
   - a **callout** (note / caution / warning),
+  - a **section** divider (see below),
   - **+ Capture** — record more steps starting at that spot: pick a capture mode
     (Screen / Window / Area / Auto), click through the steps as usual, and they're spliced
     into the report in order,
   - **+ Screenshot** — a one-shot grab inserted with **no click**: the whole screen, a chosen
     window, or a dragged area (shotAI hides itself for the grab).
 
-  New steps renumber automatically.
+  New numbered steps renumber automatically.
 - **Edit the overview** — the SOP's lead-in paragraph. You can write your own or edit the one
   Claude generates (see [[Generating SOPs with Claude]]).
 - **Open a screenshot in the image editor** (below) to annotate, crop, or redact.
@@ -35,6 +36,15 @@ carry through to every export. To convert an existing text step, use its **⋯**
 actions") menu: **Make note / caution / warning callout**, **Change to** another type, or
 **Convert to plain text**. Because callouts aren't counted, converting renumbers the remaining
 steps automatically — in the report and every export.
+
+### Section dividers
+
+A **section** marks where the procedure moves into a new phase. It renders as a **thin rule
+above a bold heading** (with optional body text) — **not** a numbered step and **not** a colored
+box. Insert one from the **+** menu (**+ Section**), or convert a text step via its **⋯** menu
+(**Make section divider**). Sections are un-numbered, so the surrounding steps stay a contiguous
+`1..N`, and the divider carries through to every export. When Claude generates an SOP that spans
+phases, its phase headings come through as sections rather than extra numbered steps.
 
 ## The image editor
 

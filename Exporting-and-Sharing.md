@@ -22,7 +22,10 @@ done. Markdown always saves as a **self-contained folder** (`<name>/` holding th
 `images/`) so your chosen location stays tidy.
 
 Every step renders as a distinct **card** — a numbered (or callout-glyph) badge beside its
-framed content — consistently across all formats.
+framed content — consistently across all formats. **Section dividers** carry through as an
+un-numbered heading with a rule above it (a phase break), never a colored box. A **narrow
+capture** (a small window or dragged area) is **centered** in the same column width as
+full-width steps in HTML, PDF, and Word, so the column doesn't read as ragged.
 
 ### The document footer
 
