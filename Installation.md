@@ -58,6 +58,35 @@ delete the projects folder shown in shotAI's **Settings → Storage**.
 
 ---
 
+## Silent / unattended install (for IT deployment)
+
+shotAI's installer is a **Squirrel** `Setup.exe`. A normal double-click is already
+low-friction — it installs for the current user with just a brief progress animation (no
+Next/Next/Finish wizard) and then launches the app. For scripted or managed rollouts, run it
+with the `--silent` switch:
+
+```
+shotAI-<version>-Setup.exe --silent
+```
+
+`--silent` suppresses the progress animation and does **not** launch the app after installing.
+
+**Notes for IT:**
+
+- **Per-user install.** shotAI installs into the signed-in user's profile
+  (`%LocalAppData%\shotai\`) and needs no administrator rights. Deploy it in the **user
+  context** — a system/device-context deployment (for example, Intune in *device* context) has
+  no user profile to install into.
+- **Squirrel-style switch.** Use `--silent`, not `/S`, `/quiet`, or `/qn` — those belong to
+  NSIS/MSI installers, and shotAI isn't one.
+- **Uninstall** is per-user, via **Settings → Apps → Installed apps** or the Squirrel
+  uninstaller under `%LocalAppData%\shotai\`.
+- **Not code-signed yet.** `--silent` hides shotAI's own UI, but it does **not** bypass Windows
+  SmartScreen/Defender (see [SmartScreen](#windows-protected-your-pc-smartscreen) above). In a
+  managed environment you may need to allow or trust the app until code-signing is in place.
+
+---
+
 ## Building from source (developers)
 
 shotAI is an Electron + React app. To run it from source:
