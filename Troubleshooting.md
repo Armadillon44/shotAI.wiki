@@ -23,6 +23,10 @@ Windows limitation, not something shotAI can work around in code.
 - **Clicks on shotAI's own windows** (the toolbar/pill) are ignored on purpose.
 - Very **rapid double-clicks** are intentionally collapsed into a single step.
 - For anything the hook can't see (menus, hovers), use **Ctrl+Shift+S**.
+- **Check whether the toolbar reported an error.** If a capture fails during recording, the
+  toolbar's top bar turns red and shows the message in place of its hint (hover it for the
+  full text). It clears once the next capture succeeds, so it may have come and gone — the
+  log has the full history either way (see *Where are my projects / logs?* below).
 
 ## The app looks like software rendering / graphics glitches
 

@@ -42,6 +42,16 @@ screenshots) and shows a small always-on-top **toolbar** that reads
 
 Each successful capture flashes a brief green ring so you know it registered.
 
+### If a capture fails
+
+If something goes wrong mid-recording, the toolbar turns its top bar **red** and replaces the
+hint line with the error, next to a **Dismiss** button. Because shotAI's main window is hidden
+while you record, the toolbar is the only place this can appear — so a long recording can't
+fail silently without you noticing.
+
+Hover the message to read it in full if it's too long for the toolbar. It clears itself as
+soon as your **next capture succeeds**, and it never carries over into a new recording.
+
 > shotAI ignores clicks on its **own** windows (the toolbar and any shotAI UI), so operating
 > the toolbar never creates junk steps.
 

@@ -14,7 +14,7 @@ Open the project and click **⬇ Export** in the report bar, then pick a format:
 | **PowerPoint** | `.pptx` | Training decks — one slide per step. |
 | **PDF** | `.pdf` | Print-ready, fixed layout. |
 | **Markdown** | `.md` in a **self-contained folder** (the `.md` + its `images/`) | Wikis, repos, docs-as-code. |
-| **HTML (for Word)** | `.html` | A simple, Arial-styled page — paste into Word or Google Docs. |
+| **HTML (for Word)** | `.html` | A simple, Arial-styled page — paste into Word or Google Docs. Screenshots are sized to paste at a readable width rather than full resolution. |
 
 When you export, a **Save dialog** opens, defaulting to the project's own **`export/`** folder
 — save it there or pick any other location (Cancel aborts). shotAI reveals the file when it's
