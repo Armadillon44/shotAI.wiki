@@ -12,7 +12,7 @@ installs just for your user account.
    shotAI-<version>-Setup.exe
    ```
 
-   (for example, `shotAI-1.1.4-Setup.exe`).
+   (for example, `shotAI-1.1.5-Setup.exe`).
 
 ## 2. Run the installer
 

@@ -9,7 +9,7 @@ Open the project and click **⬇ Export** in the report bar, then pick a format:
 
 | Format | File | Best for |
 |---|---|---|
-| **HTML** | `.html` | One self-contained file (images embedded) — easiest to share/open anywhere. |
+| **HTML** | `.html` | One self-contained file (images embedded) — easiest to share/open anywhere, and the one to use for **pasting into a knowledge-base article** (see below). |
 | **Word** | `.docx` | Editing in Microsoft Word. |
 | **PowerPoint** | `.pptx` | Training decks — one slide per step. |
 | **PDF** | `.pdf` | Print-ready, fixed layout. |
@@ -26,6 +26,32 @@ framed content — consistently across all formats. **Section dividers** carry t
 un-numbered heading with a rule above it (a phase break), never a colored box. A **narrow
 capture** (a small window or dragged area) is **centered** in the same column width as
 full-width steps in HTML, PDF, and Word, so the column doesn't read as ragged.
+
+### Pasting into a knowledge-base article
+
+To get an SOP into a **Freshservice** (or similar) knowledge-base article, export **HTML**,
+open the file in your browser, select all, copy, and paste into the article.
+
+Two things make this work, and both are automatic:
+
+- **Step cards keep the document's column width** instead of stretching to the editor's full
+  width. KB editors strip the page's outer wrapper on paste, so each block carries its own
+  width.
+- **Screenshots are embedded as AVIF**, a modern image format that is dramatically smaller.
+  A 13-step SOP goes from roughly 48 MB of embedded image data down to about 170 KB. That
+  matters because these editors re-upload every pasted image and fail — often silently, or
+  with only the last image surviving — when handed too much at once.
+
+Because each screenshot is encoded individually, exporting HTML takes a few seconds for a
+long SOP. The Export button counts the images as it goes (**"Exporting HTML… 4/10"**) so you
+can tell it's working rather than stuck.
+
+> **Tip:** paste into a **draft** first, then **save and reload** the article to confirm the
+> images stuck before publishing.
+
+> If a screenshot's on-screen text looks too small to read in the article, that's the capture,
+> not the export — a full-desktop shot shrinks a lot to fit the column. Crop the step (or
+> capture just the window) and re-export.
 
 ### The document footer
 

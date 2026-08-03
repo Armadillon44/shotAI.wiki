@@ -61,6 +61,29 @@ Check, in order:
   safety feature). Re-open that step in the editor and **Save** to bake it, then export again.
 - **PDF export produced nothing** on a headless/software-rendered setup — try **HTML** or
   **Markdown** instead.
+- **Exporting HTML takes a few seconds.** Each screenshot is compressed individually. The
+  Export button counts them (**"Exporting HTML… 4/10"**) — it isn't stuck.
+
+## Images won't paste into a knowledge-base article
+
+Use the **HTML** export (not "HTML (for Word)"), open it in a browser, select all, copy, and
+paste. shotAI keeps the pasted payload small on purpose so the editor can accept it — see
+[[Exporting and Sharing]].
+
+If images still come out broken or only the last one survives:
+
+- **Paste into a draft, then save and reload** before publishing — that's the only way to see
+  what the editor actually kept.
+- **Split a very long SOP** into two articles. These editors re-upload every pasted image and
+  have their own ceiling on how much they'll take at once.
+- **Don't paste from the "HTML (for Word)" file** into a KB editor — that variant is tuned for
+  Word and Google Docs and keeps larger images.
+
+## Screenshots look too small to read in an exported document
+
+That's the capture, not the export. A full-desktop screenshot has to shrink a lot to fit the
+document column. **Crop the step** in the editor, or capture just the **window** or a dragged
+**area** next time, and re-export.
 
 ## The "Installed apps" icon looks generic
 
