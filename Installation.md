@@ -12,7 +12,7 @@ installs just for your user account.
    shotAI-<version>-Setup.exe
    ```
 
-   (for example, `shotAI-1.1.5-Setup.exe`).
+   (for example, `shotAI-1.1.6-Setup.exe`).
 
 ## 2. Run the installer
 
@@ -45,10 +45,22 @@ never deletes your work.
 
 ## Updating
 
-Download the newer `shotAI-<version>-Setup.exe` from the Releases page and run it. It
-updates the existing installation in place. Your projects and settings are preserved.
+**shotAI tells you when a newer version is available.** Once a day, when it starts, it
+checks the Releases page. If there's something newer you'll see a notice on the home
+screen with a link to the download — and nothing at all if you're already up to date.
 
-> There is no automatic update yet — check the Releases page for new versions.
+To update, download the newer `shotAI-<version>-Setup.exe` and run it. It updates the
+existing installation in place, and your projects and settings are preserved.
+
+You can also check whenever you like: **Settings → About → Updates → Check now**. That one
+tells you either way, including when you're current.
+
+> shotAI **never downloads or installs an update by itself** — it only tells you one
+> exists. Real auto-update isn't built yet
+> ([#54](https://github.com/Armadillon44/shotAI/issues/54)).
+
+> The check is the only time shotAI contacts the internet on its own, and it sends nothing
+> about you or your projects. Turn it off any time in **Settings → About**.
 
 ## Uninstalling
 

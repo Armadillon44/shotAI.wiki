@@ -10,6 +10,13 @@ Only when *you* click **Generate SOP** (and only the redaction-baked screenshots
 review + cost estimate you approve). That request goes only to Anthropic. Nothing else is
 uploaded; there's no telemetry. See [[Editing and Annotating]] for how redaction is baked in.
 
+**Does shotAI contact the internet on its own?**
+Once a day, when it starts, it asks GitHub whether a newer version of shotAI has been
+released, so it can tell you if one has. That's it. The request sends nothing about you, your
+projects, or your usage — it just reads the public Releases page — and shotAI never downloads
+or installs an update by itself. Turn it off in **Settings → About → Check for updates**. The
+only other outbound request is the SOP generation you explicitly ask for.
+
 **Is my redaction actually safe?**
 Yes — blurs are baked into a flattened copy of the image before anything is exported or sent,
 and the export/send path is fail-closed (it refuses a step with an unbaked redaction). Treat

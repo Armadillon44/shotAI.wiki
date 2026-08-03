@@ -71,8 +71,18 @@ Controls how screenshots are taken while recording. See [[Capturing Steps]].
   set a display name to credit yourself on exports. When the toggle is on, exported documents
   read **"Created on \<date\> by \<your name\>"** instead of just **"Created on \<date\>"**. You
   must enter a name for the toggle to be usable. See [[Exporting and Sharing]].
-- **About** — app name, platform/architecture, and Electron version (useful when reporting an
-  issue).
+- **About** — app name, version, platform/architecture, and Electron version (useful when
+  reporting an issue).
+- **Updates → Check for updates** *(toggle, default on)* — once a day, when shotAI starts, it
+  asks GitHub whether a newer version has been released and tells you if one has. It never
+  installs anything by itself, and it says nothing when you're up to date.
+
+  This is **the only time shotAI contacts the internet on its own** (everything else is
+  local, or a Claude request you asked for). The check sends nothing about you or your
+  projects. Turn it off here if you'd rather it didn't, or if your IT department manages
+  shotAI's version for you. See [[Installation]].
+- **Updates → Check now** *(button)* — checks immediately, ignoring the once-a-day limit, and
+  reports either way — including "You're up to date."
 - **Getting started → Show intro tour** — replays the first-run coach-mark tour on the home
   screen.
 
