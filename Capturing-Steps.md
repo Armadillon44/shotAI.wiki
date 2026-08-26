@@ -76,11 +76,17 @@ Lower = smaller files and cheaper AI, with softer text; higher = sharper and lar
 built-in readability floor keeps small captures legible. The setting applies to **new**
 captures only. See [[Settings]].
 
-## Recording shotAI itself (demo mode)
+## Showing shotAI to other people
 
-By default the app window is hidden during capture. If you're **presenting shotAI live**,
-turn on **Settings → Capture → "Keep shotAI visible during capture"** so the window stays
-on screen. (It will then appear in the screenshots it takes, so turn it off for clean SOPs.)
+The app window hides itself while recording, so it never lands in your screenshots.
+
+If you need someone else to **see** shotAI, over a remote-control session or a screen
+share, turn on **Settings → Capture → "Show shotAI in remote sessions & screen shares"**.
+The window and the capture bar then appear to tools like Teams, Splashtop and GoToAssist,
+while still being left out of the screenshots shotAI takes. Your guides stay clean.
+
+Recording still hides the main window either way, so a remote viewer follows along using
+the capture bar. See [[Settings]].
 
 ---
 
