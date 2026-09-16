@@ -53,6 +53,24 @@ can tell it's working rather than stuck.
 > not the export — a full-desktop shot shrinks a lot to fit the column. Crop the step (or
 > capture just the window) and re-export.
 
+### Brand
+
+Every format carries the project's **brand** — its accent colours, corner radius and
+typeface — so a document looks the same wherever it was exported from and by whom. Set it
+with **View → Brand**; with a project open, that pins the project to it. See
+[[Settings]] for how pinning works.
+
+Two details worth knowing:
+
+- **The PDF embeds the typeface.** It is the one export that reaches a reader who has never
+  installed the font, so the glyphs travel inside the file. The other formats name the
+  typeface instead and fall back gracefully if it isn't installed — embedding it in the HTML
+  export would consume most of a knowledge-base editor's paste budget and the images would
+  silently drop instead.
+- **Exports always use the brand's light palette**, whatever the app is set to. A
+  dark-background SOP is unreadable printed and ruinous on toner, and an export is not a
+  screenshot of the app.
+
 ### The document footer
 
 Every exported document is footed with **"Created on \<date\>"**. If you set your name in

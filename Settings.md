@@ -87,6 +87,33 @@ Controls how screenshots are taken while recording. See [[Capturing Steps]].
   - **System** follows your Windows light/dark setting and updates live when the OS switches.
   - **Light** / **Dark** force that theme regardless of the OS.
 
+> **Looking for the brand?** It isn't in Settings — it lives in the menu bar under
+> **View → Brand**, because it is not only an app preference. Light/dark is about your
+> screen; the brand is about the **documents you produce**, so a project can be pinned to
+> one. See "Brand" below.
+
+### Brand
+
+**View → Brand** chooses which brand shotAI wears: the accent colours, the corner radius,
+and the typeface, in the app itself and in everything it exports.
+
+It works on two levels, and the difference matters:
+
+- **With no project open**, you are setting the **app** brand. New projects and the home
+  screen follow it.
+- **With a project open**, picking a brand **pins that project** to it. The project then
+  renders and exports in that brand no matter what the app is set to, so a document looks
+  the same whoever opens it and wherever they export it from. Pick **App default** to
+  unpin it again.
+
+The pin is stored in the project itself, so it travels with a shareable package and is
+understood by the macOS app too. A project pinned to a brand a build doesn't recognise
+(because it was pinned by a newer version) falls back to that machine's app brand rather
+than losing the pin — reopen it on an up-to-date build and it is still there.
+
+The home screen and Settings always use the app brand, since they don't belong to any one
+project.
+
 > **Looking for document size?** It isn't a global setting. Each project carries its own,
 > set with the **Size** slider in the project's own toolbar: **65%** to **125%**, default
 > **100%**, in 5% steps. It changes how wide the document and the screenshots in it are

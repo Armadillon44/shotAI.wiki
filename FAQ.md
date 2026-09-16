@@ -94,6 +94,21 @@ Yes: **Settings → Storage → Projects folder → Change…**.
 **Is there dark mode?**
 Yes: **Settings → Appearance → Theme** (System / Light / Dark).
 
+**Can I change the colours, or use our corporate look?**
+Yes, from 1.3.0. **View → Brand** switches the accent colours, corner radius and typeface,
+in the app and in everything it exports. With a project open, picking a brand **pins that
+project** to it, so it keeps exporting that way whatever the app is set to — useful when
+one guide belongs to a different audience than the rest. Pick **App default** to unpin.
+Exports always use the brand's light palette, because a dark-background SOP is unreadable
+printed. See [[Settings]].
+
+**Claude finished but nothing changed except the title. What happened?**
+Occasionally a generation comes back with no usable step instructions. Before 1.3.0 that was
+applied anyway, so you got a new title and overview with every step caption untouched and no
+error — easy to miss until you read the steps. From 1.3.0 shotAI refuses it, tells you, and
+leaves the project exactly as it was. Try again, and if it keeps happening raise **Effort**
+in Settings → AI. See [[Generating SOPs with Claude]].
+
 **Why is the app "unsigned"?**
 It isn't code-signed yet, so SmartScreen warns once on install (**More info → Run anyway**).
 Signing is on the roadmap.

@@ -81,6 +81,23 @@ API key where it didn't.
 
 If you've generated before, the button reads **✨ Regenerate SOP**.
 
+### If a generation comes back empty
+
+Occasionally Claude returns something that reads like a result but contains no step
+instructions — either it wrote none, or it wrote them against step numbers that don't match
+any of your screenshots. Before 1.3.0 that was applied anyway: you got a new title and
+overview, every step caption unchanged, and no error, which is easy to miss until you read
+the steps.
+
+From 1.3.0 shotAI refuses it and tells you, and **your project is left exactly as it was** —
+same title, same overview, same captions, and no revert point created. The message is:
+
+> Claude returned an incomplete SOP — no step instructions were written. Try again, and
+> consider raising Effort (Settings ▸ AI) — low effort sometimes under-produces.
+
+Trying again usually works. If it keeps happening, raise **Effort** in Settings → AI; low
+effort is the setting most likely to under-produce on a long project.
+
 ## 4. Revert if needed
 
 Not happy with the result? Click **↩ Revert AI edits** to restore the project exactly as it
@@ -141,9 +158,9 @@ reduce cost.
 
 - **Signed in with your work account:** the generation runs through your organization's
   Anthropic setup rather than through a key of yours, so no key of yours is involved. Ask your
-  IT department how that usage is accounted for. The review screen's cost note still says
-  "billed to your Anthropic key" even when you're signed in; that wording belongs to the key
-  route, and no key of yours is used while you're signed in.
+  IT department how that usage is accounted for. Since 1.3.0 the review screen names the
+  right one: signed in, it says the generation is billed to your organization's Anthropic
+  account rather than to a key of yours.
 - **Your own API key:** you pay Anthropic directly for the tokens each generation uses.
 
 ---
